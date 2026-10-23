@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Please cite this code release when referring to the analysis implementation."
+type: software
+title: "Information sources in scale-based classification of gifted students: analysis code"
+version: 1.0.0
+date-released: 2026-10-23
+authors:
+  - family-names: "Küpeli"
+    given-names: "Hatice"
+    orcid: "https://orcid.org/0009-0005-2872-5841"
+  - family-names: "Kuru"
+    given-names: "İbrahim"
+    orcid: "https://orcid.org/0000-0003-3362-3725"
+  - family-names: "Çevik"
+    given-names: "Kerim Kürşat"
+    orcid: "https://orcid.org/0000-0002-2921-506X"
+abstract: "Fixed-setting classification, input-pool sensitivity analyses and selected cohort-level results. No participant-level data are distributed."
