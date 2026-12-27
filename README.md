@@ -2,20 +2,32 @@
 
 Analysis code and selected cohort-level results accompanying a thesis-derived
 manuscript by Hatice Küpeli, İbrahim Kuru, and Kerim Kürşat Çevik.
-Public code release: **23 October 2026, version 1.0.0**.
+**Version 1.1.0 · 27 December 2026**
 
 **No participant-level data are distributed.** This is a code-and-aggregate-results
 release, not an anonymized student dataset. Original data are required to
 reproduce the empirical estimates; they are not downloaded by any script.
 
 Türkçe açıklamalar: [README_TR.md](README_TR.md).
-Direct GitHub upload: [GITHUB_YUKLEME.md](GITHUB_YUKLEME.md).
+
+## Revision analyses
+
+The [supplementary analysis code](revision_analyses/README.md) covers nested
+cross-validation, the same-source ranking, alternative cut-offs, resampling,
+continuous scores and grade restrictions. Table 8 reports performance when
+each algorithm is selected inside the training data. Tables 4–7 describe the
+initial fixed-model comparison. The two sets of estimates answer different
+questions.
+
+The supplementary analyses are distributed as code only. The results directory
+retains the public summaries from the original study.
 
 ## Contents
 
 | Path | Purpose |
 |---|---|
 | `run_analysis.py` | Fixed main analyses, pool comparisons, grade reference, correlations |
+| `revision_analyses/` | Methods for Table 8 and Tables A21–A25 |
 | `tez_ml/` | Models, fold preprocessing, resampling, evaluation, process summaries, alpha |
 | `results/` | Selected cohort-level performance, importance, correlation and reliability summaries |
 | `docs/METHODS.md` | Evaluation design and interpretation |
@@ -28,10 +40,10 @@ Direct GitHub upload: [GITHUB_YUKLEME.md](GITHUB_YUKLEME.md).
 
 ## Installation and checks
 
-Tested with **Python 3.12.14**; numeric dependencies are pinned in `requirements.txt`.
-The thesis reported Python 3.12.3. The public frozen numerical results use the
-later verification environment; old output variants are not mixed into this release.
-Matplotlib is not needed for these numerical scripts; manuscript artwork is not included.
+The supplementary analyses were checked with Python 3.12.16. The original
+release used Python 3.12.14 and the thesis reported Python 3.12.3. The files
+in `results/` retain the original verification environment. Use a clean
+checkout and the dependencies in `requirements.txt`.
 
 ```bash
 python -m venv .venv
@@ -90,10 +102,12 @@ BCDO is a separate teacher-reported construct. The analyses describe association
 with information sources; they do not isolate a causal rater effect or quantify
 method variance separately from trait relationships.
 
-Main evaluation uses fixed recorded parameters and repeated stratified 5-fold
-cross-validation with five repeats. Fold standard deviations are descriptive,
+The initial evaluation used fixed configurations with five repeats of stratified
+five-fold cross-validation. The nested analysis added three inner folds for
+algorithm selection in each outer training set. Fold standard deviations are descriptive,
 not confidence intervals. Sensitivity analyses were exploratory and not
-preregistered. Full methods, budgets and seeds are documented in `docs/METHODS.md`.
+preregistered. For the fixed models, see [Methods](docs/METHODS.md).
+For inner selection and sensitivity analyses, see [Revision analyses](revision_analyses/README.md).
 
 ## Data and materials access
 
@@ -105,7 +119,5 @@ to private data. Full scale forms and proprietary platform materials are not
 redistributed. Code review and artificial-fixture tests can be run without data;
 empirical replication requires separately authorized access to the original data.
 
-Please use `CITATION.cff` when citing this code. No manuscript DOI or final
-repository URL is asserted in this release. No software license granting
-additional reuse rights has been assigned here; those rights remain with the
-respective rights holders.
+Please use `CITATION.cff` when citing this code. The respective rights holders
+retain their rights. This repository does not grant an additional software license.

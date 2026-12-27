@@ -2,12 +2,25 @@
 
 Bu depo, Hatice Küpeli, İbrahim Kuru ve Kerim Kürşat Çevik'in tezden üretilen
 makalesinin analiz kodlarını ve seçilmiş örneklem düzeyindeki sonuçlarını içerir.
-Sürüm: **1.0.0 — 23 Ekim 2026**.
+**Sürüm 1.1.0 · 27 Aralık 2026**
 
 **Hiçbir gerçek öğrenciye ait satır düzeyinde veri bu pakette bulunmaz.**
 Adlar çıkarılmış analiz dosyaları da paylaşım kapsamının dışındadır.
 
-Paylaşılanlar:
+## Ek analizler
+
+[Ek analiz kodları](revision_analyses/README.md) makaledeki Tablo 8 ve
+A21–A25 ile ilişkilidir. Tablo 8'de algoritma her dış eğitim grubunda üç
+iç kat kullanılarak seçilir. Tablo 4–7 ilk karşılaştırmadaki sabit modelleri
+gösterir. Yeni kodlar ayrıca aynı kaynaktan alınan puanlarla basit sıralamayı,
+eşik ve yeniden örnekleme kontrollerini, sürekli puanların tahminini ve
+belirli sınıf düzeyleriyle sınırlı analizleri kapsar.
+
+Ek analizler için yalnızca kod paylaşılmıştır. Depodaki `results/` klasörü
+ilk sürümün toplu sonuçlarını içerir. Ek analizlerin ürettiği yerel dosyalar
+küçük gruplara ilişkin sayılar içerebilir ve erişimi kısıtlı tutulmalıdır.
+
+## Depo içeriği
 
 - Beş hedefin sabit yapılandırmalı sınıflandırma işlem hattı.
 - Öğretmen hedefinde girdi çıkarma ve süreç/demografi karşılaştırmaları.
@@ -15,12 +28,12 @@ Paylaşılanlar:
 - Eğitim katındaki sınıf oranlarıyla hesaplanan referans ve Pearson korelasyon kodu.
 - Cronbach alfa fonksiyonu, süreç göstergelerinin tanımları ve değişken sözlüğü.
 - Seçilmiş toplu performans, önem, korelasyon ve güvenirlik sonuçları.
-- Sabit bağımlılıklar, yapay test girdileriyle çalışan testler ve paket denetimi.
+- Sabit bağımlılıklar, örnek dizilerle çalışan testler ve paket denetimi.
 
-Paylaşılmayanlar: ham kayıtlar, ölçek yanıtları, öğrenci düzeyindeki puan ve
+Paylaşım dışında tutulan bilgiler arasında ham kayıtlar, ölçek yanıtları, öğrenci düzeyindeki puan ve
 etiketler, demografi satırları, öğrenci kodları, bireysel tahmin ve olasılıklar,
 katlardaki öğrenci listeleri, eğitilmiş modeller, küçük hücreli dağılım/örtüşme
-tabloları, kaynak veri dosyalarının parmak izleri ve özel dosya yolları.
+tabloları, kaynak veri dosyalarının parmak izleri ve özel dosya yolları bulunur.
 Ölçeklerin tam formları ve platformun kaynak kodu bu depoda değildir.
 
 Kod, gerçek veriyi indirmez. Yetkili araştırmacı kendi özel verisini ve yeni

@@ -1,4 +1,28 @@
-# Release validation — 23 October 2026
+# Validation
+
+## Supplementary analyses · 27 December 2026
+
+The supplementary procedures were rerun in Python 3.12.16 with the dependencies
+listed in the root requirements file. The rerun used the separately held research
+data. The revised command accepts ordered item columns in two CSV files instead
+of reading the original spreadsheets. We checked the following outputs locally.
+
+- Five targets, three input pools and 25 outer splits yielded 375 evaluations.
+- Two input pools and the grade restrictions yielded 250 further evaluations.
+- The ranking, resampling, score-rule and continuous-score calculations were
+  compared with the original supplementary analysis outputs.
+
+All 26 output tables matched the earlier calculations byte for byte after
+matching filenames to the revised table numbers. These files remain private.
+The comparison checks implementation consistency within the study. It provides
+no independent cohort validation.
+
+The test suite uses artificial fixtures and temporary directories. It checks
+that inner validation uses only outer training observations, source exclusions
+are applied correctly and the command rejects repository paths, unexpected
+input columns and existing destinations.
+
+## Fixed models · 23 October 2026
 
 - The public numerical entry point was run on the separately held private
   final analytical inputs, without changing participant records or labels.
