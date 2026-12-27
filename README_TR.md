@@ -2,19 +2,22 @@
 
 Bu depo, Hatice Küpeli, İbrahim Kuru ve Kerim Kürşat Çevik'in tezden üretilen
 makalesinin analiz kodlarını ve seçilmiş örneklem düzeyindeki sonuçlarını içerir.
-**Sürüm 1.1.0 · 27 Aralık 2026**
+**Temel sürüm 1.1.0 · 27 Aralık 2026**
+
+Bu çalışma kopyası, 28 Aralık tarihli makalenin eşik analizlerini içerir.
 
 **Hiçbir gerçek öğrenciye ait satır düzeyinde veri bu pakette bulunmaz.**
 Adlar çıkarılmış analiz dosyaları da paylaşım kapsamının dışındadır.
 
 ## Ek analizler
 
-[Ek analiz kodları](revision_analyses/README.md) makaledeki Tablo 8 ve
-A21–A25 ile ilişkilidir. Tablo 8'de algoritma her dış eğitim grubunda üç
-iç kat kullanılarak seçilir. Tablo 4–7 ilk karşılaştırmadaki sabit modelleri
-gösterir. Yeni kodlar ayrıca aynı kaynaktan alınan puanlarla basit sıralamayı,
-eşik ve yeniden örnekleme kontrollerini, sürekli puanların tahminini ve
-belirli sınıf düzeyleriyle sınırlı analizleri kapsar.
+[Ek analiz kodları](revision_analyses/README.md) Tablo 4, 5, 8 ve A21–A27
+ile ilişkilidir. Tablo 4’te algoritma her dış eğitim grubunda üç iç kat
+kullanılarak seçilir. Tablo 5–8 ilk karşılaştırmadaki sabit modelleri gösterir.
+[Ayrı bir komutla çalışan eşik analizi](revision_analyses/README.md#tables-a26-and-a27),
+özgün eşiklerle tek boyutlu, iki kümeli K-means eşiklerini karşılaştırır.
+Tablo A26 grup üyeliğinin kararlılığını, Tablo A27 ise aynı ridge tahminlerinin
+iki farklı etiketleme kuralı altındaki ROC-AUC değerlerini gösterir.
 
 Ek analizler için yalnızca kod paylaşılmıştır. Depodaki `results/` klasörü
 ilk sürümün toplu sonuçlarını içerir. Ek analizlerin ürettiği yerel dosyalar

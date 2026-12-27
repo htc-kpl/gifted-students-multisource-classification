@@ -2,7 +2,9 @@
 
 Analysis code and selected cohort-level results accompanying a thesis-derived
 manuscript by Hatice Küpeli, İbrahim Kuru, and Kerim Kürşat Çevik.
-**Version 1.1.0 · 27 December 2026**
+**Base release 1.1.0 · 27 December 2026**
+
+This working copy adds the cut-off analyses for the 28 December manuscript.
 
 **No participant-level data are distributed.** This is a code-and-aggregate-results
 release, not an anonymized student dataset. Original data are required to
@@ -14,10 +16,12 @@ Türkçe açıklamalar: [README_TR.md](README_TR.md).
 
 The [supplementary analysis code](revision_analyses/README.md) covers nested
 cross-validation, the same-source ranking, alternative cut-offs, resampling,
-continuous scores and grade restrictions. Table 8 reports performance when
-each algorithm is selected inside the training data. Tables 4–7 describe the
-initial fixed-model comparison. The two sets of estimates answer different
-questions.
+continuous scores and grade restrictions. Table 4 reports performance after
+algorithm selection within the training data. Tables 5–8 describe the initial
+fixed-model comparison. The [separate cut-off analysis](revision_analyses/README.md#tables-a26-and-a27)
+compares the original rules with one-dimensional two-cluster K-means. It
+examines label stability (A26) and ranks continuous ridge predictions against
+both sets of labels (A27).
 
 The supplementary analyses are distributed as code only. The results directory
 retains the public summaries from the original study.
@@ -27,7 +31,7 @@ retains the public summaries from the original study.
 | Path | Purpose |
 |---|---|
 | `run_analysis.py` | Fixed main analyses, pool comparisons, grade reference, correlations |
-| `revision_analyses/` | Methods for Table 8 and Tables A21–A25 |
+| `revision_analyses/` | Methods for Tables 4, 5, 8 and A21–A27 |
 | `tez_ml/` | Models, fold preprocessing, resampling, evaluation, process summaries, alpha |
 | `results/` | Selected cohort-level performance, importance, correlation and reliability summaries |
 | `docs/METHODS.md` | Evaluation design and interpretation |
